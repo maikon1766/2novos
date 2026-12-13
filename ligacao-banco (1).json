@@ -1,0 +1,6 @@
+{
+ "app": "sk-ligacao",
+ "versao": 1,
+ "auth": "https://ep-square-term-b6psh1af.neonauth.c-2.sa-east-1.aws.neon.tech/neondb/auth",
+ "dados": "https://ep-square-term-b6psh1af.apirest.c-2.sa-east-1.aws.neon.tech/neondb/rest/v1"
+}
